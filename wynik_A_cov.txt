@@ -1,0 +1,24 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\adamu\Desktop\Studia\3_semestr\Narzŕdzia Informatyki- lab\NI_LAB_08
+plugins: platformdirs-4.14.9, cov-7.1.0
+collected 24 items
+
+tests\test_apartment_events.py ..                                        [  8%]
+tests\test_complex_integration.py ....                                   [ 25%]
+tests\test_functional.py .........                                       [ 62%]
+tests\test_integration.py ...                                            [ 75%]
+tests\test_performance.py .s                                             [ 83%]
+tests\test_unit.py ....                                                  [100%]
+
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.13.14-final-0 _______________
+
+Name              Stmts   Miss  Cover
+-------------------------------------
+src\__init__.py       0      0   100%
+src\manager.py      111      1    99%
+src\models.py       111      0   100%
+-------------------------------------
+TOTAL               222      1    99%
+======================== 23 passed, 1 skipped in 0.81s ========================
